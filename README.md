@@ -1,3 +1,6 @@
-#Action detection for sign language 
+# Action detection for sign language 
 
-##in development
+## in development
+
+## credits:
+# Nicknohack
